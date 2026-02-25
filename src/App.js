@@ -1,4 +1,5 @@
-import StellarDapp from "./StellarDapp";
+
+import StellarDapp from './StellarDapp.jsx';
 
 function App() {
   return <StellarDapp />;
