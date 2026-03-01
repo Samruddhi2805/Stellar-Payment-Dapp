@@ -181,6 +181,30 @@ stellar contract deploy \
 
 ---
 
+Connect Wallet:-
+<img width="1920" height="1014" alt="Screenshot (106)" src="https://github.com/user-attachments/assets/dcae2e42-4c23-445f-a85a-ce590faeeaf3" />
+
+---
+
+Home Page:-
+<img width="1920" height="1026" alt="Screenshot (107)" src="https://github.com/user-attachments/assets/dac472d1-b738-470b-a8a3-8a5ce71b3151" />
+
+---
+
+Fund Sending Confirmation:-
+<img width="1920" height="1021" alt="Screenshot (108)" src="https://github.com/user-attachments/assets/a6f38fb8-3cd9-409e-abea-00a1ec84f381" />
+
+---
+
+Donation Succesfull:-
+<img width="1920" height="1019" alt="Screenshot (109)" src="https://github.com/user-attachments/assets/ab12b7d9-997e-4e79-9df9-99022bc7a00e" />
+
+
+
+
+
+
+
 ## 📄 License
 
 MIT — built for the Stellar SAM Level 2 challenge.
