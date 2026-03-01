@@ -32,8 +32,8 @@
 ### 2. Clone the repository
 
 ```bash
-git clone https://github.com/Raje0906/CrowFunding.git
-cd SAM-Project
+git clone https://github.com/Samruddhi2805/Stellar-Payment-Dapp.git
+cd CrowFunding
 ```
 
 ### 3. Install dependencies
