@@ -207,4 +207,4 @@ Donation Succesfull:-
 
 ## 📄 License
 
-MIT — built for the Stellar SAM Level 2 challenge.
+MIT — built for the Stellar Level 2 challenge.
